@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+mlflowpoe/
+.venv/
+venv/
+ENV/
+env/
+
+# MLflow & Database
+mlruns/
+mlflow.db
+mlflow.db.db
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
